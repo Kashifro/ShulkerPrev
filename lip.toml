@@ -6,6 +6,7 @@ version = "0.1.0-beta.1"
 name = "Shulker Preview"
 description = "Preview Shulker Boxes and Ender Chests in Minecraft Bedrock."
 tags = ["utility", "inventory"]
+logo = "https://github.com/Kashifro/ShulkerPrev/blob/main/ShulkerBoxPrevIcon.png?raw=true"
 
 [[variants.""]]
 side = "client"
